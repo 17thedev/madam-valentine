@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello My Madam</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="locked">
+  <!-- Background -->
+  <div class="bg" id="bg">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="vignette"></div>
+    <canvas id="dust" aria-hidden="true"></canvas>
+  </div>
+
+  <main class="wrap">
+
+    <!-- LOGIN GATE (only visible first) -->
+    <section class="screen show" id="gate" aria-label="Login gate">
+      <div class="card gateCard" id="gateCard">
+        <h1 class="h1">Hello my madam 🖤</h1>
+        <p class="p subtle">Before anything… answer this for me.</p>
+
+        <div class="rule"></div>
+
+        <form id="gateForm" autocomplete="off">
+          <label class="label" for="gateAnswer">What’s your weight (the one I know?)</label>
+
+          <div class="row">
+            <input id="gateAnswer" type="text" placeholder="Type it here…" required />
+            <button class="btn" type="submit">Enter</button>
+          </div>
+
+          <div id="gateMsg" class="msg" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- LOVE -->
+    <section class="screen" id="love" aria-label="Love letter">
+      <div class="card wide">
+        <div class="tag">A note for you</div>
+        <h2 class="h2">Read slowly 🖤</h2>
+
+        <div class="rule"></div>
+
+        <div class="letter">
+          <p id="typeTarget" class="type"></p>
+        </div>
+
+        <div class="navRow">
+          <button class="btn" data-next="songs">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SONGS -->
+    <section class="screen" id="songs" aria-label="Songs">
+      <div class="card wide">
+        <div class="tag">Songs for you</div>
+        <h2 class="h2">Press play 🎧</h2>
+        <p class="p subtle">When you want to feel close… this is for you.</p>
+
+        <div class="rule"></div>
+
+        <div class="embed">
+          <iframe
+            title="Spotify playlist"
+            src="https://open.spotify.com/embed/playlist/76YtvEUW7kIZUxDudX2eC6?utm_source=generator"
+            width="100%" height="420"
+            frameBorder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"></iframe>
+        </div>
+
+        <div class="spotifyActions">
+          <a class="btn" href="https://open.spotify.com/playlist/76YtvEUW7kIZUxDudX2eC6" target="_blank" rel="noopener">
+            Open in Spotify
+          </a>
+          <button class="btn ghost" data-next="gallery">Next</button>
+        </div>
+
+        <div class="navRow dual">
+          <button class="btn ghost" data-next="love">Back</button>
+          <button class="btn" data-next="gallery">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="screen" id="gallery" aria-label="Gallery">
+      <div class="card wide">
+        <div class="tag">Gallery</div>
+        <h2 class="h2">Little memories 📸</h2>
+        <p class="p subtle">Tap any photo to view it properly.</p>
+
+        <div class="rule"></div>
+
+        <div class="grid">
+          <!-- Videos -->
+          <figure class="tile">
+            <video class="media" controls playsinline preload="metadata" src="assets/video/Madam1.mp4"></video>
+            <figcaption class="cap">A moment I replay in my head</figcaption>
+          </figure>
+
+          <figure class="tile">
+            <video class="media" controls playsinline preload="metadata" src="assets/video/Madam2.mp4"></video>
+            <figcaption class="cap">Soft vibes, loud feelings</figcaption>
+          </figure>
+
+          <!-- Photos -->
+          <figure class="tile click" data-img="assets/images/Madam3.jpg">
+            <img class="media" src="assets/images/Madam3.jpg" alt="Memory 1" loading="lazy" />
+            <figcaption class="cap">Pretty, calm, and powerful</figcaption>
+          </figure>
+
+          <figure class="tile click" data-img="assets/images/Madam4.jpg">
+            <img class="media" src="assets/images/Madam4.jpg" alt="Memory 2" loading="lazy" />
+            <figcaption class="cap">My favorite kind of glow</figcaption>
+          </figure>
+
+          <figure class="tile click" data-img="assets/images/Madam5.jpg">
+            <img class="media" src="assets/images/Madam5.jpg" alt="Memory 3" loading="lazy" />
+            <figcaption class="cap">You look like peace</figcaption>
+          </figure>
+
+          <figure class="tile click" data-img="assets/images/Madam6.jpg">
+            <img class="media" src="assets/images/Madam6.jpg" alt="Memory 4" loading="lazy" />
+            <figcaption class="cap">The one I’m proud of</figcaption>
+          </figure>
+
+          <figure class="tile click" data-img="assets/images/Madam7.jpg">
+            <img class="media" src="assets/images/Madam7.jpg" alt="Memory 5" loading="lazy" />
+            <figcaption class="cap">Effortless, as always</figcaption>
+          </figure>
+
+          <figure class="tile click" data-img="assets/images/Madam8.jpg">
+            <img class="media" src="assets/images/Madam8.jpg" alt="Memory 6" loading="lazy" />
+            <figcaption class="cap">You and this beauty… wow</figcaption>
+          </figure>
+        </div>
+
+        <div class="navRow dual">
+          <button class="btn ghost" data-next="songs">Back</button>
+          <button class="btn" data-next="valentine">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALENTINE -->
+    <section class="screen" id="valentine" aria-label="Valentine question">
+      <div class="card wide">
+        <div class="tag">The question</div>
+        <h2 class="h2">Will you be my Valentine? ❤️‍🔥</h2>
+        <p class="p subtle">Just answer… don’t overthink it.</p>
+
+        <div class="rule"></div>
+
+        <div class="choiceArea" id="choiceArea">
+          <button class="btn big" id="yesBtn">Yes</button>
+          <button class="btn big ghost" id="noBtn" type="button">No</button>
+        </div>
+
+        <div id="finalMsg" class="msg bigMsg" aria-live="polite"></div>
+
+        <div class="navRow dual">
+          <button class="btn ghost" data-next="gallery">Back</button>
+          <button class="btn" id="restartBtn" type="button">Restart</button>
+        </div>
+      </div>
+
+      <canvas id="confetti" aria-hidden="true"></canvas>
+    </section>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="lbClose" aria-label="Close">×</button>
+    <img id="lbImg" alt="Selected memory" />
+  </div>
+
+  <!-- Celebration overlay (appears after YES) -->
+  <div class="celebrate" id="celebrate" aria-hidden="true">
+    <div class="celebrateCard">
+      <div class="spark"></div>
+      <h2 class="celebrateTitle">Yessss 🖤</h2>
+      <p class="celebrateText" id="celebrateText"></p>
+      <button class="btn ghost" id="closeCelebrate" type="button">Close</button>
+    </div>
+    <div class="hearts" id="hearts" aria-hidden="true"></div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
